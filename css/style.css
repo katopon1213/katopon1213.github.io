@@ -4,10 +4,13 @@
 
 .topall {
     display: flex;
+    gap: 16px;
 }
 
 .topchild {
     width: 33%;
+    border: 1px solid black;
+    padding: 12px;
 }
 
 img {
